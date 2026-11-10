@@ -1,0 +1,18 @@
+angka1 = int(input("2 digital terakhir NIM: "))
+digit = int(input("Digital terahir NIM: "))
+
+angka2 = digit + 1
+
+print("Angka pertama:", angka1)
+print("Angka kedua:", angka2)
+
+print("Penjumlahan:", angka1 + angka2)
+print("pengurangan:", angka1 - angka2)
+print("Perkalian:", angka1 * angka2)
+print("pembagian:", angka1 / angka2)
+print("Floor Division:", angka1 // angka2)
+print("Modulus:", angka1 % angka2)
+print("Perpangkatan:", angka1 ** angka2)
+
+
+
