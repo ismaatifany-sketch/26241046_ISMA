@@ -1,0 +1,12 @@
+a = int (input("masukan nilai a"))
+b = int (input("masukan nilai b"))
+
+print("nilai A:", a)
+print("nilai B:", b)
+print("+++++++++ hasil +++++++++")
+print("A lebih besar B", a>b)
+print("A lebih kecil B", a<b)
+print("A lebih besar = B", a>=b)
+print("A lebih besar = B", a<=b)
+print("A sama dengan B", a==b)
+print("A tidak sama dengan B", a!=b)
